@@ -11,31 +11,78 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <section class="energy-demo">
-    <h2>One Switch. A Better Tomorrow.</h2>
-
-    <img src="./energy-saving.gif"
-         alt="UoVT Energy Saving Campaign"
-         class="energy-animation">
-
-    <p>Small Actions. Big Impact.</p>
-</section>  
-  <a class="skip-link" href="#main">Skip to advice</a>
+  <a class="skip-link" href="#advice">Skip to advice</a>
   <header class="site-header">
     <a class="wordmark" href="#top" aria-label="Switch Off. Think Green. home">Switch Off.<span>Think Green.</span></a>
     <a class="header-link" href="#checklist">My daily checklist</a>
   </header>
   <main id="main">
+    <section class="banner" aria-labelledby="banner-title">
+      <div class="banner-bg" aria-hidden="true">
+        <span class="leaf l1"></span><span class="leaf l2"></span><span class="leaf l3"></span><span class="leaf l4"></span><span class="leaf l5"></span>
+        <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
+      </div>
+      <div class="banner-inner section-wrap">
+        <div class="banner-copy">
+          <p class="banner-eyebrow">UoVT student energy campaign</p>
+          <h1 class="banner-title" id="banner-title"><span class="bt-off">Switch Off.</span> <span class="bt-green">Think Green.</span></h1>
+          <p class="banner-tagline">Small actions<span class="dot">&middot;</span>Big impact<span class="dot">&middot;</span>Every day</p>
+          <a class="banner-cta" href="#checklist">Take the daily checklist</a>
+        </div>
+        <div class="banner-art" aria-hidden="true">
+          <svg viewBox="0 0 260 220" class="banner-svg">
+            <defs>
+              <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffe27a" stop-opacity=".95"/>
+                <stop offset="100%" stop-color="#ffe27a" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle class="bulb-glow" cx="80" cy="80" r="70" fill="url(#glow)"/>
+            <g class="bulb">
+              <path class="bulb-glass" d="M80 30a38 38 0 0 0-22 69c5 4 8 10 8 16v5h28v-5c0-6 3-12 8-16a38 38 0 0 0-22-69z"/>
+              <path class="bulb-filament" d="M70 98l5-22 5 12 5-12 5 22" fill="none"/>
+              <rect x="66" y="122" width="28" height="7" rx="2" fill="#cfddea"/>
+              <rect x="68" y="131" width="24" height="7" rx="2" fill="#a9bfd6"/>
+              <rect x="73" y="140" width="14" height="6" rx="3" fill="#8aa3bd"/>
+            </g>
+            <g class="switch" transform="translate(170 60)">
+              <rect width="62" height="100" rx="12" fill="#fff" stroke="#cfddea" stroke-width="3"/>
+              <rect x="17" y="18" width="28" height="64" rx="8" fill="#edf4fa"/>
+              <rect class="toggle" x="20" y="21" width="22" height="29" rx="6"/>
+              <text x="31" y="15" text-anchor="middle" class="sw-label">ON</text>
+              <text x="31" y="96" text-anchor="middle" class="sw-label">OFF</text>
+            </g>
+            <g transform="translate(130 214)"><g class="sprout">
+              <path d="M0 0v-40" stroke="#2fa35a" stroke-width="5" stroke-linecap="round"/>
+              <path class="sprout-l" d="M0-26c-20 0-30-12-30-26 18 0 30 10 30 26z" fill="#3cc06b"/>
+              <path class="sprout-r" d="M0-34c18 0 28-12 28-26-16 0-28 10-28 26z" fill="#5fd68a"/>
+            </g></g>
+          </svg>
+        </div>
+      </div>
+      <div class="banner-wave" aria-hidden="true"></div>
+    </section>
     <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">A student energy-awareness campaign</p>
-        <h1 id="hero-title">A small reminder.<br>A thoughtful habit.</h1>
+        <h2 id="hero-title" class="hero-title">A small reminder.<br>A thoughtful habit.</h2>
         <p class="hero-intro">Before you leave a university space, pause and check what can safely switch off.</p>
         <a class="primary-link" href="#advice">Explore the advice</a>
       </div>
       <figure class="product">
         <img src="wristband-updated.jpg" alt="Selected blue and white wristband concept with the message Switch Off. Think Green., university logo artwork and a QR code" width="1264" height="842" fetchpriority="high">
         <figcaption>The wearable reminder behind this campaign</figcaption>
+      </figure>
+    </section>
+    <section class="energy-demo section-wrap" aria-labelledby="energy-demo-title">
+      <div class="energy-demo-copy">
+        <p class="eyebrow">Watch the message</p>
+        <h2 id="energy-demo-title">One switch.<br>A better tomorrow.</h2>
+        <p>Our campus uses energy every day. A quick check before you leave a room helps keep that energy for when it is really needed.</p>
+        <p class="energy-demo-tag">Small actions. Big impact.</p>
+      </div>
+      <figure class="energy-demo-media">
+        <img src="energy-saving.gif" alt="Animated UoVT campaign graphic: our campus uses energy every day, so switch off what is not needed" class="energy-animation" width="508" height="508" loading="lazy">
       </figure>
     </section>
     <section class="advice-section section-wrap" id="advice" aria-labelledby="advice-title">

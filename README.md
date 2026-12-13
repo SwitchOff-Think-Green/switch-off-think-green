@@ -8,6 +8,7 @@ A small, static, mobile-friendly energy-awareness webpage for the University of 
 - `styles.css`: layout, colour and responsive styles
 - `app.js`: optional daily checklist saved only in the visitor's browser
 - `wristband-updated.jpg`: the exact user-selected wristband design image
+- `energy-saving.gif`: animated campaign graphic shown in the "One switch. A better tomorrow." section
 - `.nojekyll`: tells GitHub Pages to serve these static files without Jekyll
 
 ## Preview
