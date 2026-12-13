@@ -99,4 +99,17 @@ h3 { font-size: 1.4rem; margin-bottom: .7rem; line-height: 1.25; }
   .checklist-intro h2, .checklist-intro .eyebrow, .storage-note, .checklist-status { color: #142b47; }
   .check-row:has(input:checked) span { color: #142b47; }
   .advice-item, .check-row { break-inside: avoid; }
+
+  .energy-demo {
+    text-align: center;
+    padding: 30px;
+    background: #f0f8ff;
+    border-radius: 20px;
+}
+
+.energy-animation {
+    width: 100%;
+    max-width: 750px;
+    border-radius: 15px;
+}
 }
