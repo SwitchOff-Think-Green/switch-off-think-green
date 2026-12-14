@@ -34,7 +34,11 @@ At the supplier stage, verify the official University of Vocational Technology l
 
 ## Content and privacy
 
-The page is a student campaign, not an official university policy. It makes no energy or financial savings claims. Lab procedures and staff instructions take priority. Checklist entries stay in local browser storage and are not collected by this website. There are no analytics, accounts, embedded services or external fonts.
+The page is a student campaign, not an official university policy. It makes no energy or financial savings claims. Lab procedures and staff instructions take priority. Checklist ticks are saved in local browser storage. When a student presses **Submit today's checklist**, their registration number and the five ticks are sent to the campaign's Google Form, and Google adds a timestamped row to the linked Google Sheet. Nothing is sent before Submit is pressed. There are no analytics, accounts or external fonts.
+
+## Checklist results (Google Form)
+
+The submit settings are at the top of `app.js` (`SUBMIT`). The form needs six questions in this order: a short-answer "Registration number" and five Yes/No multiple-choice questions, one per checklist item. Set `action` to the form's `.../formResponse` address and fill in each question's `entry.` number from the form's pre-filled link. If `action` is empty, the Submit section stays hidden.
 
 The page's further-reading links identify the primary energy guidance used. The wristband artwork was supplied by the user for this project.
 

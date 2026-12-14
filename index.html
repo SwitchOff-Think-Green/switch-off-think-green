@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#06346d">
   <meta name="description" content="Small energy-saving actions for university life. A student awareness campaign by Mechatronics Technology and Manufacturing Technology students at the University of Vocational Technology.">
   <title>Switch Off. Think Green. | University energy-saving advice</title>
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#advice">Skip to advice</a>
@@ -106,7 +106,7 @@
           <p class="eyebrow">Before you leave</p>
           <h2 id="checklist-title">My daily checklist</h2>
           <p>A moment to notice the small things. Tick an action after you have checked it today.</p>
-          <p class="storage-note" id="storage-note">Your ticks stay in this browser only. This page does not send your checklist anywhere.</p>
+          <p class="storage-note" id="storage-note">Your ticks are saved in this browser. Nothing is sent unless you press Submit.</p>
           <noscript><p class="storage-note">JavaScript is off. You can still use the checklist, but your ticks will not be saved.</p></noscript>
         </div>
         <div class="checklist-panel">
@@ -116,6 +116,12 @@
             <label class="check-row"><input type="checkbox" name="computer"><span>I saved my work and used the approved computer power setting.</span></label>
             <label class="check-row"><input type="checkbox" name="equipment"><span>I checked the staff instructions for any equipment I used.</span></label>
             <label class="check-row"><input type="checkbox" name="faults"><span>I reported any fault or unnecessary running equipment I noticed.</span></label>
+            <div class="submit-block" id="submit-block" hidden>
+              <label class="regno-label" for="regno">Registration number</label>
+              <input class="regno-input" id="regno" name="regno" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. MEC/22/B1/27" maxlength="30">
+              <p class="submit-note">When you press Submit, your registration number and today's ticks are sent to the campaign team for the project evaluation. Nothing else is collected.</p>
+              <button class="submit-button" type="submit">Submit today's checklist</button>
+            </div>
             <button class="reset-button" type="reset">Reset for a new day</button>
           </form>
           <p id="checklist-status" class="checklist-status" role="status" aria-live="polite"></p>
