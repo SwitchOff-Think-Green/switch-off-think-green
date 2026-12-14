@@ -140,7 +140,12 @@ h3 { font-size: 1.4rem; margin-bottom: .7rem; line-height: 1.25; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .banner, .banner *, .banner-bg span { animation: none !important; opacity: 1 !important; transform: none !important; }
+  .banner, .banner * { animation: none !important; }
+  .banner-eyebrow, .banner-title span, .banner-tagline, .banner-cta { opacity: 1 !important; transform: none !important; }
+  .bulb-glow { opacity: 0; }
+  .bulb-glass { fill: #dbe6f1; }
+  .bulb-filament { stroke: #8aa3bd; }
+  .toggle { transform: translateY(29px); fill: #3cc06b; }
   .leaf, .spark { display: none !important; }
 }
 @media print {
